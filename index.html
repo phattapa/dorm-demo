@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ระบบหอพัก (Demo)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <strong id="brand">ระบบหอพัก</strong>
+    <nav id="nav"></nav>
+    <span id="who"></span>
+  </header>
+  <main id="view"></main>
+  <div id="login"><div class="card"><h2>เข้าสู่ระบบ</h2><p id="loginMsg">ใช้บัญชี Google ที่อยู่ในรายชื่อ admin</p><div id="gbtn"></div></div></div>
+  <dialog id="dlg"></dialog>
+  <div id="busy" hidden>กำลังทำงาน…</div>
+  <div id="toast" hidden></div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+  <script src="https://accounts.google.com/gsi/client" async onload="initLogin()"></script>
+</body>
+</html>
