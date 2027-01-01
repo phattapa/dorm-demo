@@ -32,3 +32,11 @@ dialog{border:0;border-radius:12px;padding:20px;width:min(640px,94vw);box-shadow
 .form label{display:flex;flex-direction:column;font-size:13px;gap:3px}
 #busy,#toast{position:fixed;right:16px;bottom:16px;background:#111827;color:#fff;padding:10px 16px;border-radius:8px;z-index:10;max-width:90vw}
 #toast.err{background:#b91c1c}
+
+.chart{display:flex;gap:8px;overflow-x:auto;margin-top:10px}
+.chart>div{flex:1;min-width:52px;text-align:center;font-size:11px}
+.chart .bars{height:150px;display:flex;align-items:flex-end;justify-content:center;gap:3px}
+.chart i{width:16px;border-radius:3px 3px 0 0}
+.billed{background:#93c5fd}.paid{background:#16a34a}
+.key{display:inline-block;width:10px;height:10px;margin-left:8px}
+.room button{font-size:12px;padding:3px 8px;margin-top:6px}
